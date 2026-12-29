@@ -74,3 +74,5 @@
 ||steampowered.com^
 ||kakaogames.com^
 ||krafton.com^
+||gamepass.com^
+||game.kakao.com^
