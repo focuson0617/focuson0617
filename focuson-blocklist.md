@@ -14,6 +14,8 @@
 ||tiktok.com^
 ||facebook.com^
 ||weverse.io^
+||yandex.com^
+||telegram.org^
 ! Game & Ent
 ||playvalorant.com^
 ||roblox.com^
@@ -44,6 +46,21 @@
 ||crunchyroll.com^
 ||zeta-ai.io^
 ||laftel.net^
+||image-comic.pstatic.net^
+||webtoon.com^
+||webtoons-static.pstatic.net^
+||webtoon-phinf.pstatic.net^
+||webtoons.com^
+||toki*.com^
+||blacktoon*.com^
+||marumaru*.com^
+||newtoki*.com^
+||booktoki*.org^
+||peertrk.com^
+||newtoki*.org^
+||toonkor.net^
+||toonkor*.org^
+||wfwf*.com^
 ! VPN
 ||nordvpn.com^
 ||nordcdn.com^
