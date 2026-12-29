@@ -60,3 +60,17 @@
 ||one.one.one.one^
 ||mask.icloud.com^
 ||mask-h2.icloud.com^
+! Game
+[]riotgames.com^
+[]minecraft.net^
+[]xbox.com^
+[]battle.net^
+[]nexon.com^
+[]nc.com^
+[]poki.com^
+[]leagueoflegends.com^
+[]riotcdn.net^
+[]pvp.net^
+[]steampowered.com^
+[]kakaogames.com^
+[]krafton.com^
